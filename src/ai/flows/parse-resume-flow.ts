@@ -10,7 +10,6 @@
  */
 
 import {ai} from '@/ai/genkit';
-import {googleAI} from '@genkit-ai/google-genai';
 import {z} from 'genkit';
 
 const ParseResumeInputSchema = z.object({
@@ -58,7 +57,7 @@ const prompt = ai.definePrompt({
   name: 'parseResumePrompt',
   input: {schema: ParseResumeInputSchema},
   output: {schema: ParseResumeOutputSchema},
-  model: 'googleai/gemini-pro',
+  model: 'gemini-pro',
   prompt: `You are an expert resume parser. Your task is to analyze the provided resume document and extract key information in a structured JSON format.
 
   Analyze the resume provided in the media.

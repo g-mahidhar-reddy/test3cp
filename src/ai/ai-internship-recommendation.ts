@@ -13,7 +13,6 @@
  */
 
 import {ai} from '@/ai/genkit';
-import {googleAI} from '@genkit-ai/google-genai';
 import {z} from 'genkit';
 
 // Define the schema for a student profile.
@@ -66,7 +65,7 @@ const recommendInternshipsPrompt = ai.definePrompt({
   name: 'recommendInternshipsPrompt',
   input: {schema: RecommendationInputSchema},
   output: {schema: RecommendationOutputSchema},
-  model: 'googleai/gemini-pro',
+  model: 'gemini-pro',
   prompt: `You are an expert career counselor AI for students. Your task is to recommend internships to students based on their profile and the available internship descriptions.
 
   Analyze the provided student profile:
